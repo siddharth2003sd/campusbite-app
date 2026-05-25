@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "32742936014",
+    "project_id": "campusbite-c66ea",
+    "storage_bucket": "campusbite-c66ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32742936014:android:238652eaa25d03a8b6af9f",
+        "android_client_info": {
+          "package_name": "com.aistudio.campusbite.uwqpzs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2ubQ3_KJw4l08eV_QLbhTlsfL9bWLqR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

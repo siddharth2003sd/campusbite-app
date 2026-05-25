@@ -1,0 +1,6 @@
+{
+  "name": "CampusBite",
+  "description": "Smart Campus Canteen Management System - food browsing, real-time ordering, and multi-actor dashboard for Student, Admin, Kitchen & Delivery",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
